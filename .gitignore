@@ -1,2 +1,10 @@
+
+# Virtual Environment
 /.venv/
+
+# Caches
 *__pycache__/
+
+
+# Environment Variables
+.env
